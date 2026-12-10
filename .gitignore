@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+**/config.h
+*.dump
+*.backup
+node_modules/
